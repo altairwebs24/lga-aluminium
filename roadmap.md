@@ -5,3 +5,4 @@
 - [ ] Create public media storage and upload only site assets.
 - [ ] Make the quote form redirect to WhatsApp with the completed enquiry details.
 - [ ] Verify desktop/mobile rendering, page navigation, and the quote handoff.
+- [ ] Replace the logo everywhere with the newly supplied image, including the browser icon.

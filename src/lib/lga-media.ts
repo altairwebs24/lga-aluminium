@@ -1,7 +1,7 @@
 const storageBase = `${import.meta.env["VITE_SUPABASE_URL"]?.replace(/\/+$/, "") ?? ""}/storage/v1/object/public/lga-aluminium-media`;
 
 export const lgaMedia = {
-  logo: `${storageBase}/lga-aluminium-logo.jpg`,
+  logo: `${storageBase}/lga-aluminium-logo.png`,
   heroVideo: `${storageBase}/hero-window-systems.mp4`,
   secondVideo: `${storageBase}/architecture-windows.mp4`,
   projects: {
