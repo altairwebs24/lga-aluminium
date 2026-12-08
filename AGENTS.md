@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep the shared public-site navigation, footer, and visual primitives in reusable components so the five public pages remain consistent.
+- Serve supplied site media from the public Cloud bucket and keep original media binaries out of committed source files.
+- Build quote handoffs in the browser as a prefilled WhatsApp link so visitor details reach the business without storing enquiry records.
